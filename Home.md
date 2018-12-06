@@ -132,14 +132,20 @@ No accessory
 The part acc_none serves as a placeholder for a weapon with conventional behavior, nothing more. A rocket launcher with this non-part will always have the Explosive element. 
 
 
-4. Other resources
+# 4. Other resources
+
 •	The Gearcalc tool, whose mechanics research made the precise data on this page possible 
-•	For an alternate specification of every rocket launcher part's contribution to the whole, see http://blmodding.wikidot.com/launcher 
+
+
+•	For an alternate specification of every rocket launcher part's contribution to the whole, see 
+        http://blmodding.wikidot.com/launcher 
+
+
 •	Part Spotter's Guide presents visuals of every part. 
 
 
 
-5: Missile vehicle
+# 5: Missile vehicle
 
 Missile truck MZKT 79221  
 In the military, vehicles such as trucks or tractor units can be used to transport or launch missiles(rockets with warheads), essentially a form of rocket artillery. Such a vehicle may transport one or multiple missiles. The missile vehicle may be a self-propelled unit or the missile holder/launcher may be on a trailertowed by a prime mover. They are used in the military forces of a number of countries in the world. Long missiles are commonly transported parallel to the ground on these vehicles, but elevated into an inclined or vertical position for launching. Missile vehicles include transporter erector launchers (TEL) and multiple rocket launchers (MRL) such as the Patriot missile system. Single or dual missile vehicles often transport their missiles uncovered. The missile batteries of multiple rocket launchers often hold their missiles inside tubular or rectangular canisters for each missile, from which the missiles or rockets can be launched (or fired, in other words). Many missile trucks use pneumatic (air-filled) tires, although they may be large and specialized for offroad travel. However, some missile vehicles use tractor crawler drive similar to that of a tank.
@@ -159,6 +165,7 @@ The Katyusha rocket launcher was an early launcher mostly mounted on missile tru
 Table 1:
 
 
+![table 1](https://user-images.githubusercontent.com/42692629/49590860-ec4fe300-f992-11e8-8496-6fab970f3fdd.PNG)
 
 
 
