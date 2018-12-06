@@ -147,6 +147,18 @@ The Katyusha rocket launcher was an early launcher mostly mounted on missile tru
 
 
 
+# 6: Requirement And Total Cost 
+
+
+
+
+
+![fig 3](https://user-images.githubusercontent.com/42692629/49590694-819ea780-f992-11e8-8bc1-7187c9a577f3.PNG)
+
+
+Table 1:
+
+
 
 
 
